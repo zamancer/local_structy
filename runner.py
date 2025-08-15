@@ -42,7 +42,7 @@ def run_exercise(exercise_name):
     """Run the exercise code directly (like Structy's Run button)."""
     module = load_exercise_module(exercise_name)
     if module:
-        print(f"Running {exercise_name}...")
+        print(f"Completed {exercise_name}.")
         # The exercise file should have runnable code at module level
 
 
