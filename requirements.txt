@@ -1,0 +1,5 @@
+# Python dependencies for Local Structy
+# Add your dependencies here as needed
+# Example:
+# pytest==7.4.0
+# numpy==1.24.3
