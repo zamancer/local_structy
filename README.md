@@ -193,3 +193,5 @@ def run_tests(module):
 ## Available Exercises
 
 - **anagram**: Check if two strings are anagrams of each other
+- **multiply-roman-binary**: Multiply Roman numerals by binary numbers
+- **social-network-spread**: Calculate influence spread in social networks with depth limits
